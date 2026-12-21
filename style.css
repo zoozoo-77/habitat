@@ -1,0 +1,206 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.main-page {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    display: grid;
+    grid-template-rows: 0.85fr 1.3fr 0.85fr;
+}
+
+.section {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    text-decoration: none;
+}
+
+.section img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.sky img {
+    object-position: center 35%;
+}
+
+.land img {
+    object-position: center 50%;
+}
+
+.water img {
+    object-position: center 50%;
+}
+
+.sea-page {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.sea-page img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+.earth-page {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.earth-page img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+.sky-page {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.sky-page img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+.page-nav {
+    position: fixed;
+    top: 20px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 25px;
+    box-sizing: border-box;
+    z-index: 100;
+    pointer-events: none;
+}
+
+.page-nav a {
+    display: block;
+    width: 165px;
+    height: 97px;
+    overflow: hidden;
+    pointer-events: auto;
+}
+
+.page-nav img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+@media screen and (max-width: 1000px) {
+    .main-page {
+        height: 100vh;
+        height: 100dvh;
+        grid-template-rows: 0.85fr 1.3fr 0.85fr;
+    }
+
+    .page-nav {
+        top: 15px;
+        padding: 0 18px;
+    }
+
+    .page-nav a {
+        width: 120px;
+        height: 70px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    html,
+    body {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
+
+    .main-page {
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        grid-template-rows: 0.85fr 1.3fr 0.85fr;
+    }
+
+    .section {
+        width: 100%;
+        height: 100%;
+    }
+
+    .section img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .sky img {
+        object-position: center 35%;
+    }
+
+    .land img,
+    .water img {
+        object-position: center 50%;
+    }
+
+    .sea-page,
+    .earth-page,
+    .sky-page {
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        overflow: hidden;
+    }
+
+    .sea-page img,
+    .earth-page img,
+    .sky-page img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .page-nav {
+        top: 10px;
+        padding: 0 10px;
+    }
+
+    .page-nav a {
+        width: 85px;
+        height: 50px;
+    }
+
+    .page-nav img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
